@@ -1,0 +1,11 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = "Theo's tech blog"
+# theme = 'rusty-typewriter'
+# theme='diary'
+# theme="typo"
+theme="hugo-theme-monochrome"
+
+[caches]
+[caches.images]
+dir = ':cacheDir/images'
